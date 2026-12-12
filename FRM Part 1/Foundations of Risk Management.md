@@ -12,3 +12,5 @@
 - _Market liquidity risk,_ sometimes known as trading liquidity risk, is the risk of a loss in asset value when markets temporarily seize up.
 
 **Operational risk** can be defined as the “risk of loss resulting from inadequate or failed internal processes, people, and systems or from external events.”
+
+**Reputation risk** is the danger that a firm will suffer a sudden fall in its market standing or brand with economic consequences (e.g., through losing customers or counterparties).
