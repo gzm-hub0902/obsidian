@@ -6,3 +6,9 @@
 - A debtor fails to pay interest or principal on a loan (bankruptcy risk or default risk);
 - An obligor or counterparty is downgraded (downgrade risk), indicating an increase in risk that may lead to an immediate loss in value of a credit-linked security;
 - A counterparty to a market trade fails to perform (counterparty risk), including settlement or Herstatt risk.
+
+**Liquidity risk** is used to describe two quite separate kinds of risk: funding liquidity risk and market liquidity risk.
+- _Funding liquidity risk_ is the risk that covers the risk that a firm cannot access enough liquid cash and assets to meet its obligations.
+- _Market liquidity risk,_ sometimes known as trading liquidity risk, is the risk of a loss in asset value when markets temporarily seize up.
+
+**Operational risk** can be defined as the “risk of loss resulting from inadequate or failed internal processes, people, and systems or from external events.”
