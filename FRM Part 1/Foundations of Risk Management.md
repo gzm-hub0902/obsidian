@@ -1,0 +1,8 @@
+**Market risk** is driven by:
+- _General market risk:_ This is the risk that an asset class will fall in value, leading to a fall in the value of an individual asset or portfolio.
+- _Specific market risk:_ This is the risk that an individual asset will fall in value more than the general asset class.
+
+**Credit risk** arises from the failure of one party to fulfill its financial obligations to another party. Some examples of credit risk include
+- A debtor fails to pay interest or principal on a loan (bankruptcy risk or default risk);
+- An obligor or counterparty is downgraded (downgrade risk), indicating an increase in risk that may lead to an immediate loss in value of a credit-linked security;
+- A counterparty to a market trade fails to perform (counterparty risk), including settlement or Herstatt risk.
