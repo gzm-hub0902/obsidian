@@ -18,3 +18,5 @@
 The risk management choices: avoid risk, retain risk. mitigate risk, transfer risk
 
 **Expected loss** (EL) is the average loss a position taker might expect to incur from a position or portfolio.
+EL = EAD × LGD × PD, where exposure at default (EAD), the severity of loss given default  (LGD),
+the borrower’s probability of default (PD)
