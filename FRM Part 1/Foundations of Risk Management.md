@@ -17,3 +17,4 @@
 
 The risk management choices: avoid risk, retain risk. mitigate risk, transfer risk
 
+**Expected loss** (EL) is the average loss a position taker might expect to incur from a position or portfolio.
